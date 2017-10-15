@@ -1,10 +1,10 @@
 ### Plan for upcoming releases:
 
 #### v.0.2
-Create LilyPond file from scratch.
+- Create LilyPond file from scratch.
 
 #### v.0.3
-MusicXML import
+- MusicXML import
 
 #### Other ToDos
-Simple cli script
+- Simple cli script
